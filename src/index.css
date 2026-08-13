@@ -1,0 +1,56 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  background: #0B0F19;
+}
+
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+  color: #E5E7EB;
+}
+
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-track { background: #111827; }
+::-webkit-scrollbar-thumb { background: #374151; border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: #4B5563; }
+
+/* Leaflet dark theme tweaks */
+.leaflet-container {
+  background: #0B0F19 !important;
+  font-family: 'Inter', sans-serif;
+}
+.leaflet-control-zoom a {
+  background: #1F2937 !important;
+  color: #06B6D4 !important;
+  border-color: #374151 !important;
+}
+.leaflet-control-zoom a:hover {
+  background: #374151 !important;
+}
+.leaflet-control-attribution {
+  background: rgba(11,15,25,0.7) !important;
+  color: #6B7280 !important;
+}
+.leaflet-control-attribution a { color: #06B6D4 !important; }
+
+.mono { font-family: 'JetBrains Mono', ui-monospace, monospace; }
+
+@keyframes scanline {
+  0% { transform: translateY(-100%); }
+  100% { transform: translateY(100%); }
+}
+.scanline {
+  animation: scanline 3s linear infinite;
+}
+
+@keyframes blink-dot {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.35; }
+}
+.blink-dot { animation: blink-dot 1.6s ease-in-out infinite; }
